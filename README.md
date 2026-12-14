@@ -69,8 +69,8 @@
 | Проект | Что делает | Стек |
 | --- | --- | --- |
 | **[resume](https://github.com/MikeIv/resume)** | Сайт-резюме: из одного YAML собираются сайт, PDF, DOCX, JSON Resume и `llms.txt` | Nuxt 4, SSG, Vitest, Lighthouse 100 |
-| **[radisson](https://github.com/MikeIv/booking_hotel)** | Бронирование отеля Radisson: номера, тарифы, доп. услуги, мультибронирование, оплата, несколько языков | Nuxt 4, Vue 3, TypeScript, Nuxt UI, PrimeVue, Pinia, Vitest, Playwright |
-| **[nuxt-booking-app](https://github.com/MikeIv/nuxt-booking-app)** | Второй отель на той же кодовой базе бронирования: номера, тарифы, оплата, мультиязычность | Nuxt 4, Vue 3, Nuxt UI, PrimeVue, Pinia, Vitest, Playwright |
+| **[radisson](https://github.com/MikeIv/booking_hotel)** | Бронирование отеля Radisson: номера, тарифы, доп. услуги, мультибронирование, оплата, несколько языков — запущено | Nuxt 4, Vue 3, TypeScript, Nuxt UI, PrimeVue, Pinia, Vitest, Playwright |
+| **[nuxt-booking-app](https://github.com/MikeIv/nuxt-booking-app)** | Второй отель на той же кодовой базе бронирования: номера, тарифы, оплата, мультиязычность — запущен на russiahotel.ru | Nuxt 4, Vue 3, Nuxt UI, PrimeVue, Pinia, Vitest, Playwright |
 | **[Nuxt4_full](https://github.com/MikeIv/Nuxt4_full)** | Mini-SaaS: task board с ролями, авторизацией и миграциями | Nuxt 4, Nitro, Prisma, PostgreSQL, better-auth |
 | **[SC_Shelkovskiy](https://github.com/MikeIv/SC_Shelkovskiy)** | Сайт ТРЦ «Щёлковский» (schelkovsky-trc.ru): каталог, афиша, интерактивная схема этажей и парковки, формы | Nuxt 4, Nitro, Nuxt UI, TypeScript |
 | **[RyazPressa](https://ryazpressa.ru/)** | Медиаплатформа издательства «Пресса»: публикации, рубрики и серверная часть — [код](https://github.com/MikeIv/RyazPressa) | Vue 3, TypeScript, Nitro |
